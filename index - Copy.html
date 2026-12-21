@@ -1,0 +1,1738 @@
+<!DOCTYPE html>
+<html lan="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Keta &amp; Company Advocates | Trusted Legal Counsel in Kenya</title>
+
+<meta name="description" content="Keta & Company Advocates provides trusted, practical and client-focused legal services in Kenya. Explore our practice areas and book a consultation.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+/* =========================================================
+   KETA & COMPANY — LAW FIRM HOMEPAGE
+   ========================================================= */
+
+:root{
+    --navy:#0b1f33;
+    --navy-2:#132d46;
+    --navy-3:#1d3c59;
+    --gold:#b89452;
+    --gold-light:#d4b77b;
+    --cream:#f7f5ef;
+    --off-white:#fbfaf7;
+    --white:#ffffff;
+    --text:#263746;
+    --muted:#687787;
+    --border:#e4e6e8;
+    --shadow:0 15px 45px rgba(11,31,51,.09);
+    --max:1180px;
+    --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"DM Sans",Arial,sans-serif;
+    color:var(--text);
+    background:var(--white);
+    line-height:1.7;
+    overflow-x:hidden;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+a{
+    color:inherit;
+}
+
+::selection{
+    background:var(--gold);
+    color:#fff;
+}
+
+/* Elegant thin scrollbar */
+::-webkit-scrollbar{width:9px;}
+::-webkit-scrollbar-track{background:var(--off-white);}
+::-webkit-scrollbar-thumb{background:var(--navy-3);border-radius:10px;}
+::-webkit-scrollbar-thumb:hover{background:var(--gold);}
+
+.container{
+    width:min(var(--max), calc(100% - 40px));
+    margin:auto;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.site-header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+    border-bottom:1px solid rgba(255,255,255,.14);
+    transition:background .4s var(--ease), box-shadow .4s var(--ease),
+               border-color .4s var(--ease), backdrop-filter .4s var(--ease);
+}
+
+.site-header.scrolled{
+    background:rgba(7,24,40,.92);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    border-bottom:1px solid rgba(212,183,123,.22);
+    box-shadow:0 10px 35px rgba(4,15,26,.35);
+}
+
+.navbar{
+    width:min(1240px, calc(100% - 50px));
+    margin:auto;
+    min-height:88px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:30px;
+    transition:min-height .4s var(--ease);
+}
+
+.site-header.scrolled .navbar{
+    min-height:72px;
+}
+
+.logo{
+    text-decoration:none;
+    color:white;
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+/* --- Logo image, framed like the classic crest --- */
+.logo-mark{
+    width:44px;
+    height:44px;
+    border:1px solid rgba(255,255,255,.65);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+    flex-shrink:0;
+    transition:border-color .3s var(--ease), transform .3s var(--ease);
+}
+
+.logo:hover .logo-mark{
+    border-color:var(--gold-light);
+    transform:rotate(-2deg);
+}
+
+.logo-mark img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* Fallback: if the image is missing, show the classic scale icon */
+.logo-mark img[src=""],
+.logo-mark img:not([src]){
+    display:none;
+}
+
+.logo-text strong{
+    display:block;
+    font-family:"Playfair Display",serif;
+    font-size:22px;
+    line-height:1.1;
+    letter-spacing:.2px;
+    transition:color .3s var(--ease);
+}
+
+.logo:hover .logo-text strong{
+    color:var(--gold-light);
+}
+
+.logo-text span{
+    display:block;
+    font-size:9px;
+    letter-spacing:2.2px;
+    text-transform:uppercase;
+    opacity:.7;
+    margin-top:3px;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:27px;
+}
+
+.nav-links a{
+    color:rgba(255,255,255,.9);
+    text-decoration:none;
+    font-size:13px;
+    font-weight:500;
+    transition:color .25s var(--ease);
+    position:relative;
+    padding:4px 0;
+}
+
+/* Gold underline that sweeps in */
+.nav-links a:not(.nav-consult)::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:100%;
+    height:1px;
+    background:var(--gold-light);
+    transform:scaleX(0);
+    transform-origin:right;
+    transition:transform .35s var(--ease);
+}
+
+.nav-links a:not(.nav-consult):hover::after{
+    transform:scaleX(1);
+    transform-origin:left;
+}
+
+.nav-links a:hover{
+    color:var(--gold-light);
+}
+
+.nav-consult{
+    padding:11px 18px;
+    border:1px solid rgba(255,255,255,.45);
+    overflow:hidden;
+}
+
+.nav-consult::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:white;
+    transform:translateY(101%);
+    transition:transform .35s var(--ease);
+    z-index:-1;
+}
+
+.nav-consult{
+    z-index:1;
+}
+
+.nav-consult:hover{
+    color:var(--navy)!important;
+}
+
+.nav-consult:hover::before{
+    transform:translateY(0);
+}
+
+.mobile-menu{
+    display:none;
+    color:white;
+    background:none;
+    border:0;
+    font-size:22px;
+    cursor:pointer;
+    transition:color .25s var(--ease);
+}
+
+.mobile-menu:hover{
+    color:var(--gold-light);
+}
+
+/* Mobile overlay menu */
+.mobile-nav{
+    position:fixed;
+    inset:0;
+    z-index:2000;
+    background:rgba(7,24,40,.98);
+    backdrop-filter:blur(10px);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    opacity:0;
+    pointer-events:none;
+    transition:opacity .4s var(--ease);
+}
+
+.mobile-nav.open{
+    opacity:1;
+    pointer-events:auto;
+}
+
+.mobile-nav a{
+    color:white;
+    text-decoration:none;
+    font-family:"Playfair Display",serif;
+    font-size:30px;
+    padding:10px 0;
+    opacity:0;
+    transform:translateY(18px);
+    transition:opacity .45s var(--ease), transform .45s var(--ease), color .25s var(--ease);
+}
+
+.mobile-nav.open a{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.mobile-nav a:hover{
+    color:var(--gold-light);
+}
+
+.mobile-nav-close{
+    position:absolute;
+    top:28px;
+    right:30px;
+    background:none;
+    border:0;
+    color:white;
+    font-size:26px;
+    cursor:pointer;
+    transition:color .25s var(--ease), transform .25s var(--ease);
+}
+
+.mobile-nav-close:hover{
+    color:var(--gold-light);
+    transform:rotate(90deg);
+}
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.hero{
+    min-height:760px;
+    position:relative;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+    background:
+        linear-gradient(90deg,
+        rgba(6,22,37,.97) 0%,
+        rgba(10,30,48,.91) 48%,
+        rgba(10,30,48,.55) 100%),
+        linear-gradient(135deg,#0b1f33,#1d3c59);
+}
+
+/* Subtle diagonal texture */
+.hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:repeating-linear-gradient(
+        115deg,
+        transparent 0px,
+        transparent 110px,
+        rgba(212,183,123,.035) 110px,
+        rgba(212,183,123,.035) 111px
+    );
+    pointer-events:none;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    width:600px;
+    height:600px;
+    right:-250px;
+    top:100px;
+    border:1px solid rgba(212,183,123,.18);
+    border-radius:50%;
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    width:min(var(--max),calc(100% - 40px));
+    margin:auto;
+    padding-top:80px;
+}
+
+.hero-kicker{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:var(--gold-light);
+    text-transform:uppercase;
+    letter-spacing:3px;
+    font-size:11px;
+    font-weight:700;
+    margin-bottom:25px;
+}
+
+.hero-kicker::before{
+    content:"";
+    width:42px;
+    height:1px;
+    background:var(--gold);
+}
+
+.hero h1{
+    max-width:760px;
+    color:white;
+    font-family:"Playfair Display",serif;
+    font-size:clamp(48px,6vw,78px);
+    line-height:1.04;
+    font-weight:600;
+    letter-spacing:-1.5px;
+}
+
+.hero h1 span{
+    color:var(--gold-light);
+    position:relative;
+    display:inline-block;
+}
+
+.hero h1 span::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:6px;
+    width:100%;
+    height:2px;
+    background:var(--gold);
+    opacity:.45;
+    transform:scaleX(0);
+    transform-origin:left;
+    animation:underlineSweep 1s var(--ease) 1.4s forwards;
+}
+
+@keyframes underlineSweep{
+    to{transform:scaleX(1);}
+}
+
+.hero-description{
+    max-width:650px;
+    color:rgba(255,255,255,.76);
+    font-size:17px;
+    margin-top:28px;
+}
+
+.hero-actions{
+    display:flex;
+    gap:16px;
+    margin-top:38px;
+    flex-wrap:wrap;
+}
+
+.btn-primary,
+.btn-outline{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    padding:14px 25px;
+    text-decoration:none;
+    font-size:13px;
+    font-weight:700;
+    transition:.3s var(--ease);
+}
+
+.btn-primary{
+    background:var(--gold);
+    color:white;
+    border:1px solid var(--gold);
+}
+
+.btn-primary i{
+    transition:transform .3s var(--ease);
+}
+
+.btn-primary:hover{
+    background:var(--gold-light);
+    border-color:var(--gold-light);
+    transform:translateY(-2px);
+    box-shadow:0 12px 28px rgba(184,148,82,.35);
+}
+
+.btn-primary:hover i{
+    transform:translateX(4px);
+}
+
+.btn-outline{
+    color:white;
+    border:1px solid rgba(255,255,255,.45);
+}
+
+.btn-outline:hover{
+    background:white;
+    color:var(--navy);
+    transform:translateY(-2px);
+}
+
+.hero-bottom{
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    z-index:3;
+    background:rgba(7,24,40,.72);
+    backdrop-filter:blur(8px);
+    -webkit-backdrop-filter:blur(8px);
+    border-top:1px solid rgba(255,255,255,.1);
+}
+
+.hero-metrics{
+    width:min(var(--max),calc(100% - 40px));
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+}
+
+.metric{
+    padding:22px 25px;
+    border-right:1px solid rgba(255,255,255,.1);
+    transition:background .3s var(--ease);
+}
+
+.metric:hover{
+    background:rgba(212,183,123,.06);
+}
+
+.metric:last-child{
+    border-right:0;
+}
+
+.metric strong{
+    display:block;
+    color:white;
+    font-family:"Playfair Display",serif;
+    font-size:22px;
+}
+
+.metric span{
+    color:rgba(255,255,255,.58);
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+
+/* =========================================================
+   INTRO
+   ========================================================= */
+
+.intro{
+    padding:105px 0;
+    background:var(--off-white);
+}
+
+.intro-grid{
+    display:grid;
+    grid-template-columns:1fr 1.35fr;
+    gap:80px;
+    align-items:start;
+}
+
+.eyebrow{
+    color:var(--gold);
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    margin-bottom:15px;
+}
+
+.section-title{
+    font-family:"Playfair Display",serif;
+    color:var(--navy);
+    font-size:clamp(34px,4vw,50px);
+    line-height:1.15;
+    font-weight:600;
+}
+
+.intro-copy{
+    font-size:17px;
+    color:var(--muted);
+    max-width:690px;
+}
+
+.intro-copy p + p{
+    margin-top:18px;
+}
+
+.signature{
+    margin-top:30px;
+    color:var(--navy);
+    font-family:"Playfair Display",serif;
+    font-style:italic;
+    font-size:19px;
+}
+
+.signature small{
+    display:block;
+    font-family:"DM Sans",sans-serif;
+    font-style:normal;
+    font-size:10px;
+    color:var(--muted);
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    margin-top:2px;
+}
+
+
+/* =========================================================
+   PRACTICE AREAS
+   ========================================================= */
+
+.practice{
+    padding:110px 0;
+    background:white;
+}
+
+.section-heading{
+    max-width:700px;
+    margin-bottom:55px;
+}
+
+.practice-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    border-top:1px solid var(--border);
+    border-left:1px solid var(--border);
+}
+
+.practice-card{
+    padding:35px 27px;
+    min-height:280px;
+    border-right:1px solid var(--border);
+    border-bottom:1px solid var(--border);
+    transition:.35s var(--ease);
+    position:relative;
+    overflow:hidden;
+}
+
+/* Gold accent line that drops from the top on hover */
+.practice-card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:3px;
+    background:linear-gradient(90deg,var(--gold),var(--gold-light));
+    transform:scaleX(0);
+    transform-origin:left;
+    transition:transform .4s var(--ease);
+}
+
+.practice-card:hover{
+    background:var(--navy);
+    transform:translateY(-4px);
+    box-shadow:var(--shadow);
+}
+
+.practice-card:hover::before{
+    transform:scaleX(1);
+}
+
+.practice-icon{
+    width:44px;
+    height:44px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:var(--gold);
+    border:1px solid var(--gold);
+    margin-bottom:27px;
+    transition:.35s var(--ease);
+}
+
+.practice-card:hover .practice-icon{
+    background:var(--gold);
+    color:var(--navy);
+    transform:rotate(-6deg);
+}
+
+.practice-card h3{
+    color:var(--navy);
+    font-family:"Playfair Display",serif;
+    font-size:22px;
+    margin-bottom:12px;
+    transition:color .35s var(--ease);
+}
+
+.practice-card p{
+    color:var(--muted);
+    font-size:13px;
+    transition:color .35s var(--ease);
+}
+
+.practice-card:hover h3{
+    color:white;
+}
+
+.practice-card:hover p{
+    color:rgba(255,255,255,.68);
+}
+
+
+/* =========================================================
+   VALUES
+   ========================================================= */
+
+.values{
+    padding:105px 0;
+    background:var(--cream);
+}
+
+.values-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:80px;
+    align-items:center;
+}
+
+.values-list{
+    display:grid;
+    gap:0;
+    margin-top:25px;
+}
+
+.value{
+    display:grid;
+    grid-template-columns:45px 1fr;
+    gap:18px;
+    padding:22px 0;
+    border-bottom:1px solid rgba(11,31,51,.12);
+    transition:padding-left .3s var(--ease);
+}
+
+.value:hover{
+    padding-left:8px;
+}
+
+.value-number{
+    color:var(--gold);
+    font-family:"Playfair Display",serif;
+    font-size:20px;
+}
+
+.value h3{
+    color:var(--navy);
+    font-size:16px;
+    margin-bottom:5px;
+}
+
+.value p{
+    color:var(--muted);
+    font-size:13px;
+}
+
+.values-panel{
+    background:var(--navy);
+    padding:55px;
+    min-height:420px;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    position:relative;
+    overflow:hidden;
+}
+
+.values-panel::before{
+    content:"";
+    position:absolute;
+    width:280px;
+    height:280px;
+    border:1px solid rgba(212,183,123,.25);
+    border-radius:50%;
+    right:-100px;
+    top:-100px;
+    transition:transform .6s var(--ease);
+}
+
+.values-panel:hover::before{
+    transform:scale(1.12);
+}
+
+.values-panel h3{
+    position:relative;
+    color:white;
+    font-family:"Playfair Display",serif;
+    font-size:31px;
+    line-height:1.25;
+    margin-bottom:18px;
+}
+
+.values-panel h3::before{
+    content:"\201C";
+    display:block;
+    color:var(--gold);
+    font-size:70px;
+    line-height:.6;
+    margin-bottom:18px;
+    opacity:.85;
+}
+
+.values-panel p{
+    position:relative;
+    color:rgba(255,255,255,.67);
+    font-size:14px;
+}
+
+
+/* =========================================================
+   BLOG
+   ========================================================= */
+
+.blog-section{
+    padding:110px 0;
+    background:var(--off-white);
+}
+
+.blog-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:end;
+    gap:30px;
+    margin-bottom:45px;
+}
+
+.blog-header-copy{
+    max-width:650px;
+}
+
+.view-all{
+    color:var(--navy);
+    font-size:13px;
+    font-weight:700;
+    text-decoration:none;
+    white-space:nowrap;
+    border-bottom:1px solid var(--gold);
+    padding-bottom:5px;
+    transition:color .25s var(--ease), letter-spacing .3s var(--ease);
+}
+
+.view-all:hover{
+    color:var(--gold);
+    letter-spacing:.5px;
+}
+
+.blog-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.blog-card{
+    background:white;
+    border:1px solid var(--border);
+    transition:.35s var(--ease);
+    overflow:hidden;
+}
+
+.blog-card:hover{
+    transform:translateY(-5px);
+    box-shadow:var(--shadow);
+}
+
+.blog-image{
+    width:100%;
+    height:210px;
+    object-fit:cover;
+    background:var(--navy);
+}
+
+.blog-placeholder{
+    height:210px;
+    background:linear-gradient(135deg,var(--navy),var(--navy-3));
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:var(--gold-light);
+    font-size:34px;
+    position:relative;
+    overflow:hidden;
+    transition:.5s var(--ease);
+}
+
+/* Soft radial glow behind icon on hover */
+.blog-placeholder::after{
+    content:"";
+    position:absolute;
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    background:radial-gradient(circle,rgba(212,183,123,.28),transparent 70%);
+    opacity:0;
+    transform:scale(.5);
+    transition:.5s var(--ease);
+}
+
+.blog-card:hover .blog-placeholder::after{
+    opacity:1;
+    transform:scale(1);
+}
+
+.blog-card:hover .blog-placeholder i{
+    transform:scale(1.12) rotate(-4deg);
+}
+
+.blog-placeholder i{
+    position:relative;
+    z-index:1;
+    transition:.5s var(--ease);
+}
+
+.blog-body{
+    padding:27px;
+}
+
+.blog-category{
+    color:var(--gold);
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:1.7px;
+    text-transform:uppercase;
+}
+
+.blog-body h3{
+    color:var(--navy);
+    font-family:"Playfair Display",serif;
+    font-size:21px;
+    line-height:1.3;
+    margin:10px 0 12px;
+}
+
+.blog-body p{
+    color:var(--muted);
+    font-size:13px;
+    line-height:1.7;
+}
+
+.blog-link{
+    display:inline-flex;
+    align-items:center;
+    gap:7px;
+    margin-top:20px;
+    color:var(--navy);
+    text-decoration:none;
+    font-size:12px;
+    font-weight:700;
+    transition:color .25s var(--ease), gap .3s var(--ease);
+}
+
+.blog-link:hover{
+    color:var(--gold);
+    gap:12px;
+}
+
+.empty-blog{
+    grid-column:1/-1;
+    text-align:center;
+    padding:40px;
+    color:var(--muted);
+}
+
+
+/* =========================================================
+   CONSULTATION CTA
+   ========================================================= */
+
+.cta{
+    background:var(--navy);
+    padding:90px 0;
+    position:relative;
+    overflow:hidden;
+}
+
+.cta::after{
+    content:"";
+    position:absolute;
+    width:450px;
+    height:450px;
+    border:1px solid rgba(212,183,123,.15);
+    border-radius:50%;
+    right:-180px;
+    top:-180px;
+    transition:transform .8s var(--ease);
+}
+
+.cta:hover::after{
+    transform:scale(1.08);
+}
+
+.cta-content{
+    position:relative;
+    z-index:2;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+}
+
+.cta h2{
+    color:white;
+    font-family:"Playfair Display",serif;
+    font-size:clamp(34px,4vw,48px);
+    line-height:1.15;
+    max-width:650px;
+}
+
+.cta p{
+    color:rgba(255,255,255,.65);
+    margin-top:12px;
+    max-width:600px;
+    font-size:14px;
+}
+
+.cta-action{
+    flex-shrink:0;
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.footer{
+    background:#071827;
+    color:white;
+    padding:65px 0 25px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1.4fr 1fr 1fr 1fr;
+    gap:50px;
+    padding-bottom:50px;
+    border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.footer-brand p{
+    color:rgba(255,255,255,.55);
+    font-size:13px;
+    max-width:320px;
+    margin-top:17px;
+}
+
+.footer-col h4{
+    color:white;
+    font-size:13px;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    margin-bottom:20px;
+    position:relative;
+    padding-bottom:10px;
+}
+
+.footer-col h4::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:26px;
+    height:1px;
+    background:var(--gold);
+}
+
+.footer-col ul{
+    list-style:none;
+}
+
+.footer-col ul li{
+    margin-bottom:11px;
+}
+
+.footer-col ul a{
+    color:rgba(255,255,255,.55);
+    text-decoration:none;
+    font-size:13px;
+    transition:.25s var(--ease);
+}
+
+.footer-col ul a:hover{
+    color:var(--gold-light);
+    padding-left:5px;
+}
+
+.footer-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    padding-top:25px;
+    color:rgba(255,255,255,.45);
+    font-size:12px;
+}
+
+.footer-social{
+    display:flex;
+    gap:14px;
+}
+
+.footer-social a{
+    color:rgba(255,255,255,.55);
+    font-size:15px;
+    width:34px;
+    height:34px;
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition:.3s var(--ease);
+}
+
+.footer-social a:hover{
+    color:var(--navy);
+    background:var(--gold-light);
+    border-color:var(--gold-light);
+    transform:translateY(-3px);
+}
+
+
+/* =========================================================
+   WHATSAPP FLOATING BUTTON
+   ========================================================= */
+
+.whatsapp-float{
+    position:fixed;
+    bottom:24px;
+    right:24px;
+    z-index:9999;
+    width:58px;
+    height:58px;
+    border-radius:50%;
+    background:#25d366;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:30px;
+    text-decoration:none;
+    box-shadow:0 10px 25px rgba(37,211,102,.45);
+    transition:transform .25s var(--ease), box-shadow .25s var(--ease);
+}
+
+.whatsapp-float:hover{
+    transform:translateY(-3px) scale(1.05);
+    box-shadow:0 15px 32px rgba(37,211,102,.55);
+    color:#fff;
+}
+
+.whatsapp-float::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    border-radius:50%;
+    background:#25d366;
+    opacity:.35;
+    animation:wa-pulse 2.2s ease-out infinite;
+    z-index:-1;
+}
+
+@keyframes wa-pulse{
+    0%{transform:scale(1);opacity:.35;}
+    70%{transform:scale(1.55);opacity:0;}
+    100%{transform:scale(1.55);opacity:0;}
+}
+
+
+/* =========================================================
+   BACK TO TOP
+   ========================================================= */
+
+.back-to-top{
+    position:fixed;
+    bottom:96px;
+    right:32px;
+    z-index:9998;
+    width:44px;
+    height:44px;
+    border-radius:50%;
+    border:1px solid rgba(255,255,255,.4);
+    background:rgba(7,24,40,.85);
+    color:var(--gold-light);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:14px;
+    cursor:pointer;
+    opacity:0;
+    pointer-events:none;
+    transform:translateY(14px);
+    transition:.35s var(--ease);
+}
+
+.back-to-top.show{
+    opacity:1;
+    pointer-events:auto;
+    transform:translateY(0);
+}
+
+.back-to-top:hover{
+    background:var(--gold);
+    color:#fff;
+    border-color:var(--gold);
+}
+
+
+/* =========================================================
+   SCROLL REVEAL ANIMATIONS
+   ========================================================= */
+
+.reveal{
+    opacity:0;
+    transform:translateY(34px);
+    transition:opacity .8s var(--ease), transform .8s var(--ease);
+}
+
+.reveal.visible{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* Staggered children (grids) */
+.reveal-stagger > *{
+    opacity:0;
+    transform:translateY(28px);
+    transition:opacity .7s var(--ease), transform .7s var(--ease);
+}
+
+.reveal-stagger.visible > *{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.reveal-stagger.visible > *:nth-child(1){transition-delay:.05s;}
+.reveal-stagger.visible > *:nth-child(2){transition-delay:.13s;}
+.reveal-stagger.visible > *:nth-child(3){transition-delay:.21s;}
+.reveal-stagger.visible > *:nth-child(4){transition-delay:.29s;}
+.reveal-stagger.visible > *:nth-child(5){transition-delay:.37s;}
+.reveal-stagger.visible > *:nth-child(6){transition-delay:.45s;}
+.reveal-stagger.visible > *:nth-child(7){transition-delay:.53s;}
+.reveal-stagger.visible > *:nth-child(8){transition-delay:.61s;}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media(max-width:1024px){
+    .practice-grid{grid-template-columns:repeat(2,1fr);}
+    .blog-grid{grid-template-columns:1fr 1fr;}
+    .values-grid{grid-template-columns:1fr;}
+    .intro-grid{grid-template-columns:1fr;gap:45px;}
+}
+
+@media(max-width:768px){
+    .nav-links{display:none;}
+    .mobile-menu{display:block;}
+    .hero{min-height:640px;}
+    .hero-metrics{grid-template-columns:1fr;}
+    .metric{border-right:0;border-bottom:1px solid rgba(255,255,255,.1);}
+    .metric:last-child{border-bottom:0;}
+    .cta-content{flex-direction:column;align-items:flex-start;}
+    .blog-grid{grid-template-columns:1fr;}
+    .blog-header{flex-direction:column;align-items:flex-start;}
+    .footer-grid{grid-template-columns:1fr;gap:35px;}
+    .footer-bottom{flex-direction:column;text-align:center;}
+    .values-panel{padding:40px;}
+    .back-to-top{right:28px;bottom:90px;}
+}
+
+@media(max-width:560px){
+    .practice-grid{grid-template-columns:1fr;}
+    .whatsapp-float{width:52px;height:52px;font-size:26px;bottom:18px;right:18px;}
+    .back-to-top{bottom:82px;right:22px;}
+}
+
+@media(prefers-reduced-motion:reduce){
+    *,*::before,*::after{
+        animation-duration:.01ms!important;
+        transition-duration:.01ms!important;
+    }
+    .reveal,.reveal-stagger > *{opacity:1;transform:none;}
+}
+
+</style>
+</head>
+<body>
+
+<!-- =========================================================
+     HEADER
+     ========================================================= -->
+<header class="site-header" id="siteHeader">
+    <nav class="navbar">
+        <a href="#" class="logo">
+            <span class="logo-mark">
+                <img src="images/website-logo.png" alt="Keta &amp; Company Logo"
+                     onerror="this.outerHTML='<i class=\'fa-solid fa-scale-balanced\' style=\'color:#fff;font-size:18px\'></i>'">
+            </span>
+            <span class="logo-text">
+                <strong>Keta &amp; Company</strong>
+                <span>Advocates &middot; Kenya</span>
+            </span>
+        </a>
+        <div class="nav-links">
+            <a href="about.html">About</a>
+            <a href="#practice">Practice Areas</a>
+            <a href="#values">Why Us</a>
+            <a href="#insights">Insights</a>
+            <a href="contact.html" class="nav-consult">Book a Consultation</a>
+            <a href="team.html">Our team</a>
+        </div>
+        <button class="mobile-menu" id="mobileMenuBtn" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    </nav>
+</header>
+
+<!-- Mobile overlay menu -->
+<div class="mobile-nav" id="mobileNav">
+    <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    <a href="about.html">About</a>
+    <a href="#practice">Practice Areas</a>
+    <a href="#values">Why Us</a>
+    <a href="#insights">Insights</a>
+    <a href="contact.html">Book a Consultation</a>
+    <a href="team.html">Our team</a>
+</div>
+
+<!-- =========================================================
+     HERO
+     ========================================================= -->
+<section class="hero">
+    <div class="hero-content">
+        <div class="hero-kicker reveal visible">Trusted Legal Counsel in Kenya</div>
+        <h1 class="reveal visible">Clear counsel.<br>Decisive <span>advocacy.</span></h1>
+        <p class="hero-description reveal visible">
+            Keta &amp; Company Advocates provides practical, client-focused legal services
+            across Kenya. We combine deep legal expertise with a genuine
+            commitment to protecting your interests — in and out of court.
+        </p>
+        <div class="hero-actions reveal visible">
+            <a href="#contact.html" class="btn-primary">Book a Consultation <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#practice" class="btn-outline">Explore Practice Areas</a>
+        </div>
+    </div>
+    <div class="hero-bottom">
+        <div class="hero-metrics">
+            <div class="metric">
+                <strong><span class="counter" data-target="15">0</span>+</strong>
+                <span>Years of Practice</span>
+            </div>
+            <div class="metric">
+                <strong><span class="counter" data-target="800">0</span>+</strong>
+                <span>Matters Resolved</span>
+            </div>
+            <div class="metric">
+                <strong><span class="counter" data-target="98">0</span>%</strong>
+                <span>Client Satisfaction</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================
+     INTRO
+     ========================================================= -->
+<section class="intro" id="about">
+    <div class="container">
+        <div class="intro-grid">
+            <div class="reveal">
+                <div class="eyebrow">About the Firm</div>
+                <h2 class="section-title">Advocates who put your interests first</h2>
+            </div>
+            <div class="intro-copy reveal">
+                <p>
+                    Founded in Kisumu, Keta &amp; Company has built its reputation
+                    on straight answers, careful preparation, and tenacious
+                    representation. We advise individuals, families, and businesses
+                    on the legal questions that matter most to them.
+                </p>
+                <p>
+                    From the first consultation to the final resolution, you will
+                    always know where your matter stands and what your options are.
+                </p>
+                <div class="signature">
+                    A. Mwangi
+                    <small>Managing Partner</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================
+     PRACTICE AREAS
+     ========================================================= -->
+<section class="practice" id="practice">
+    <div class="container">
+        <div class="section-heading reveal">
+            <div class="eyebrow">Practice Areas</div>
+            <h2 class="section-title">Comprehensive legal services</h2>
+        </div>
+        <div class="practice-grid reveal-stagger">
+            <div class="practice-card">
+                <div class="practice-icon"><i class="fa-solid fa-landmark"></i></div>
+                <h3>Corporate &amp; Commercial</h3>
+                <p>Company formation, contracts, compliance, and day-to-day commercial advisory for growing businesses.</p>
+            </div>
+            <div class="practice-card">
+                <div class="practice-icon"><i class="fa-solid fa-house"></i></div>
+                <h3>Conveyancing &amp; Property</h3>
+                <p>Sale and purchase agreements, title transfers, leases, and property due diligence across Kenya.</p>
+            </div>
+            <div class="practice-card">
+                <div class="practice-icon"><i class="fa-solid fa-people-group"></i></div>
+                <h3>Family Law</h3>
+                <p>Divorce, custody, maintenance, and succession matters handled with discretion and sensitivity.</p>
+            </div>
+            <div class="practice-card">
+                <div class="practice-icon"><i class="fa-solid fa-briefcase"></i></div>
+                <h3>Employment &amp; Labour</h3>
+                <p>Employment contracts, workplace disputes, terminations, and compliance with Kenyan labour law.</p>
+            </div>
+            <div class="practice-card">
+                <div class="practice-icon"><i class="fa-solid fa-gavel"></i></div>
+                <h3>Litigation &amp; Dispute Resolution</h3>
+                <p>Skilled courtroom advocacy and strategic negotiation across civil and commercial disputes.</p>
+            </div>
+            <div class="practice-card">
+                <div class="practice-icon"><i class="fa-solid fa-file-contract"></i></div>
+                <h3>Wills &amp; Estate Planning</h3>
+                <p>Wills, trusts, powers of attorney, and estate administration tailored to your family&#39;s needs.</p>
+            </div>
+            <div class="practice-card">
+                <div class="practice-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3>Criminal Defence</h3>
+                <p>Robust defence representation protecting your rights at every stage of the criminal process.</p>
+            </div>
+            <div class="practice-card">
+                <div class="practice-icon"><i class="fa-solid fa-globe"></i></div>
+                <h3>Immigration &amp; Business Mobility</h3>
+                <p>Work permits, visas, and advisory for investors and professionals coming to or leaving Kenya.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================
+     VALUES
+     ========================================================= -->
+<section class="values" id="values">
+    <div class="container">
+        <div class="values-grid">
+            <div class="reveal">
+                <div class="eyebrow">Why Choose Us</div>
+                <h2 class="section-title">The principles behind our practice</h2>
+                <div class="values-list">
+                    <div class="value">
+                        <div class="value-number">01</div>
+                        <div>
+                            <h3>Client-First Counsel</h3>
+                            <p>Advice shaped around your goals, your budget, and your timeline — not ours.</p>
+                        </div>
+                    </div>
+                    <div class="value">
+                        <div class="value-number">02</div>
+                        <div>
+                            <h3>Radical Transparency</h3>
+                            <p>Clear fees, honest assessments, and regular updates. No surprises.</p>
+                        </div>
+                    </div>
+                    <div class="value">
+                        <div class="value-number">03</div>
+                        <div>
+                            <h3>Relentless Preparation</h3>
+                            <p>Every matter is researched and prepared as if it will be decided in court.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="values-panel reveal">
+                <h3>The law is our craft. Your peace of mind is our objective.</h3>
+                <p>That belief guides every brief we take on, from a simple affidavit to complex commercial litigation.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================
+     BLOG
+     ========================================================= -->
+<section class="blog-section" id="insights">
+    <div class="container">
+        <div class="blog-header reveal">
+            <div class="blog-header-copy">
+                <div class="eyebrow">Insights</div>
+                <h2 class="section-title">Legal insights &amp; updates</h2>
+            </div>
+            <a href="#" class="view-all">View All Articles</a>
+        </div>
+        <div class="blog-grid reveal-stagger">
+            <article class="blog-card">
+                <div class="blog-placeholder"><i class="fa-solid fa-scale-balanced"></i></div>
+                <div class="blog-body">
+                    <div class="blog-category">Property Law</div>
+                    <h3>5 Things to Check Before Buying Land in Kenya</h3>
+                    <p>From title searches to land rates, here is the due diligence every buyer should complete before signing an agreement.</p>
+                    <a href="#" class="blog-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+            <article class="blog-card">
+                <div class="blog-placeholder"><i class="fa-solid fa-file-signature"></i></div>
+                <div class="blog-body">
+                    <div class="blog-category">Employment</div>
+                    <h3>Understanding Your Rights During Termination</h3>
+                    <p>What Kenyan labour law says about notice, severance, and fair procedure when employment ends.</p>
+                    <a href="#" class="blog-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+            <article class="blog-card">
+                <div class="blog-placeholder"><i class="fa-solid fa-scroll"></i></div>
+                <div class="blog-body">
+                    <div class="blog-category">Estate Planning</div>
+                    <h3>Why Every Kenyan Adult Needs a Valid Will</h3>
+                    <p>Drafting a will is simpler than most people think — and far cheaper than the disputes that follow without one.</p>
+                    <a href="#" class="blog-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================
+     CONSULTATION CTA
+     ========================================================= -->
+<section class="cta" id="contact">
+    <div class="container">
+        <div class="cta-content reveal">
+            <div>
+                <h2>Ready to talk about your legal matter?</h2>
+                <p>Reach out today for a confidential consultation. We respond within one business day — or instantly on WhatsApp.</p>
+            </div>
+            <div class="cta-action">
+                <a href="https://wa.me/254715753730?text=Hello%20Keta%20%26%20Company%2C%20I%20would%20like%20to%20book%20a%20consultation."
+                   target="_blank" rel="noopener" class="btn-primary">
+                    <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand reveal">
+                <a href="#" class="logo">
+                    <span class="logo-mark">
+                        <img src="images/logo-mark.png" alt="Keta &amp; Company Logo"
+                             onerror="this.outerHTML='<i class=\'fa-solid fa-scale-balanced\' style=\'color:#fff;font-size:18px\'></i>'">
+                    </span>
+                    <span class="logo-text">
+                        <strong>Keta &amp; Company</strong>
+                        <span>Advocates &middot; Kenya</span>
+                    </span>
+                </a>
+                <p>
+                    Trusted, practical and client-focused legal counsel serving
+                    individuals and businesses across Kenya.
+                </p>
+            </div>
+            <div class="footer-col reveal">
+                <h4>Practice Areas</h4>
+                <ul>
+                    <li><a href="#practice">Corporate &amp; Commercial</a></li>
+                    <li><a href="#practice">Conveyancing &amp; Property</a></li>
+                    <li><a href="#practice">Family Law</a></li>
+                    <li><a href="#practice">Litigation</a></li>
+                </ul>
+            </div>
+            <div class="footer-col reveal">
+                <h4>Firm</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#values">Why Choose Us</a></li>
+                    <li><a href="#insights">Insights</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col reveal">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:+254715753730">+254 715 753 730</a></li>
+                    <li><a href="mailto:info@ketaadvocates.co.ke">info@ketaadvocates.co.ke</a></li>
+                    <li><a href="#">Kisumu, Kenya</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2026 Keta &amp; Company Advocates. All rights reserved.</span>
+            <div class="footer-social">
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://wa.me/254715753730" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- =========================================================
+     WHATSAPP FLOATING BUTTON
+     ========================================================= -->
+<a href="https://wa.me/254715753730?text=Hello%20Keta%20%26%20Company%2C%20I%20would%20like%20to%20book%20a%20consultation."
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener"
+   aria-label="Chat with us on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- Back to top -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+</button>
+
+<script>
+(function(){
+    "use strict";
+
+    /* ---------- Sticky header that solidifies on scroll ---------- */
+    var header = document.getElementById("siteHeader");
+    function onScrollHeader(){
+        if(window.scrollY > 40){
+            header.classList.add("scrolled");
+        }else{
+            header.classList.remove("scrolled");
+        }
+    }
+    window.addEventListener("scroll", onScrollHeader, {passive:true});
+    onScrollHeader();
+
+    /* ---------- Mobile overlay menu ---------- */
+    var mobileNav = document.getElementById("mobileNav");
+    var openBtn = document.getElementById("mobileMenuBtn");
+    var closeBtn = document.getElementById("mobileNavClose");
+
+    function openMenu(){
+        mobileNav.classList.add("open");
+        document.body.style.overflow = "hidden";
+        // Stagger the links
+        var links = mobileNav.querySelectorAll("a");
+        links.forEach(function(link, i){
+            link.style.transitionDelay = (0.08 + i * 0.06) + "s";
+        });
+    }
+    function closeMenu(){
+        mobileNav.classList.remove("open");
+        document.body.style.overflow = "";
+        var links = mobileNav.querySelectorAll("a");
+        links.forEach(function(link){
+            link.style.transitionDelay = "0s";
+        });
+    }
+
+    openBtn.addEventListener("click", openMenu);
+    closeBtn.addEventListener("click", closeMenu);
+    mobileNav.querySelectorAll("a").forEach(function(link){
+        link.addEventListener("click", closeMenu);
+    });
+
+    /* ---------- Scroll reveal ---------- */
+    var revealEls = document.querySelectorAll(".reveal, .reveal-stagger");
+    if("IntersectionObserver" in window){
+        var io = new IntersectionObserver(function(entries){
+            entries.forEach(function(entry){
+                if(entry.isIntersecting){
+                    entry.target.classList.add("visible");
+                    io.unobserve(entry.target);
+                }
+            });
+        }, {threshold:0.12, rootMargin:"0px 0px -40px 0px"});
+        revealEls.forEach(function(el){ io.observe(el); });
+    }else{
+        revealEls.forEach(function(el){ el.classList.add("visible"); });
+    }
+
+    /* ---------- Animated counters ---------- */
+    var counters = document.querySelectorAll(".counter");
+    var countersDone = false;
+
+    function animateCounters(){
+        if(countersDone) return;
+        countersDone = true;
+        counters.forEach(function(el){
+            var target = parseInt(el.getAttribute("data-target"), 10);
+            var duration = 1600;
+            var start = null;
+            function step(ts){
+                if(!start) start = ts;
+                var p = Math.min((ts - start) / duration, 1);
+                var eased = 1 - Math.pow(1 - p, 3);
+                el.textContent = Math.round(target * eased);
+                if(p < 1) requestAnimationFrame(step);
+            }
+            requestAnimationFrame(step);
+        });
+    }
+
+    var metricsBar = document.querySelector(".hero-metrics");
+    if(metricsBar && "IntersectionObserver" in window){
+        var cio = new IntersectionObserver(function(entries){
+            entries.forEach(function(entry){
+                if(entry.isIntersecting){
+                    animateCounters();
+                    cio.disconnect();
+                }
+            });
+        }, {threshold:0.3});
+        cio.observe(metricsBar);
+    }else{
+        animateCounters();
+    }
+
+    /* ---------- Back to top ---------- */
+    var backToTop = document.getElementById("backToTop");
+    window.addEventListener("scroll", function(){
+        if(window.scrollY > 500){
+            backToTop.classList.add("show");
+        }else{
+            backToTop.classList.remove("show");
+        }
+    }, {passive:true});
+    backToTop.addEventListener("click", function(){
+        window.scrollTo({top:0, behavior:"smooth"});
+    });
+
+    /* ---------- Footer year (keeps copyright current) ---------- */
+    var yearSpan = document.querySelector(".footer-bottom span");
+    if(yearSpan){
+        var year = new Date().getFullYear();
+        yearSpan.innerHTML = "&copy; " + year + " Keta &amp; Company Advocates. All rights reserved.";
+    }
+})();
+</script>
+
+</body>
+</html>
