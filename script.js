@@ -2,7 +2,7 @@ let dbClient
 
 window.addEventListener('load' ,() => {
     const supabaseUrl = "https://hjbrllpbpajzmgpgkadf.supabase.co/";
-    const supabasekey = "sb_publishable_KJ0vSBO8Q1UFQZ52wywslA_zxrkJ9ga";
+    const supabasekey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhqYnJsbHBicGFqem1ncGdrYWRmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODY2OTYxOTIsImV4cCI6MjEwMjI3MjE5Mn0.MeUv7ugRF0QMXamvgVdJ0oFvpdnxBAgH3efi8Hnszv4";
 
     if (window.supabase) {
         dbClient = window.supabase.createClient(supabaseUrl, supabasekey);
